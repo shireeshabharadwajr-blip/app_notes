@@ -1,0 +1,1 @@
+from .average_calc import calculate_average, calculate_total
